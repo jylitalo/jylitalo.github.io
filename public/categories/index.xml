@@ -12,49 +12,63 @@
 			<copyright>Juha Ylitalo &amp;lt;juha@ylitalot.net&amp;gt;</copyright>
 		
 		
-			<lastBuildDate>Mon, 09 Nov 2026 12:00:00 +0200</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0200</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Hardware</title>
-				<link>http://localhost:1313/categories/hardware/</link>
-				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
-				<guid>http://localhost:1313/categories/hardware/</guid>
+				<title>Fluxcd</title>
+				<link>http://localhost:1313/categories/fluxcd/</link>
+				<pubDate>Sun, 06 Dec 2026 12:00:00 +0200</pubDate>
+				<guid>http://localhost:1313/categories/fluxcd/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Git</title>
+				<link>http://localhost:1313/categories/git/</link>
+				<pubDate>Sun, 06 Dec 2026 12:00:00 +0200</pubDate>
+				<guid>http://localhost:1313/categories/git/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Homelab</title>
 				<link>http://localhost:1313/categories/homelab/</link>
-				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
+				<pubDate>Sun, 06 Dec 2026 12:00:00 +0200</pubDate>
 				<guid>http://localhost:1313/categories/homelab/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Index</title>
 				<link>http://localhost:1313/categories/index/</link>
-				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
+				<pubDate>Sun, 06 Dec 2026 12:00:00 +0200</pubDate>
 				<guid>http://localhost:1313/categories/index/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Secret</title>
+				<link>http://localhost:1313/categories/secret/</link>
+				<pubDate>Sun, 06 Dec 2026 12:00:00 +0200</pubDate>
+				<guid>http://localhost:1313/categories/secret/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>K3s</title>
 				<link>http://localhost:1313/categories/k3s/</link>
-				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
+				<pubDate>Tue, 17 Nov 2026 12:00:00 +0200</pubDate>
 				<guid>http://localhost:1313/categories/k3s/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Linux</title>
 				<link>http://localhost:1313/categories/linux/</link>
-				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
+				<pubDate>Tue, 17 Nov 2026 12:00:00 +0200</pubDate>
 				<guid>http://localhost:1313/categories/linux/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Secret</title>
-				<link>http://localhost:1313/categories/secret/</link>
+				<title>Hardware</title>
+				<link>http://localhost:1313/categories/hardware/</link>
 				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
-				<guid>http://localhost:1313/categories/secret/</guid>
+				<guid>http://localhost:1313/categories/hardware/</guid>
 				<description></description>
 			</item>
 			<item>

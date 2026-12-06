@@ -12,22 +12,29 @@
 			<copyright>Juha Ylitalo &amp;lt;juha@ylitalot.net&amp;gt;</copyright>
 		
 		
-			<lastBuildDate>Mon, 09 Nov 2026 12:00:00 +0200</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0200</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Changing git repository for flux</title>
+				<link>http://localhost:1313/posts/flux-repository/</link>
+				<pubDate>Sun, 06 Dec 2026 12:00:00 +0200</pubDate>
+				<guid>http://localhost:1313/posts/flux-repository/</guid>
+				<description>&lt;p&gt;When you need to change git repository that your fluxcd is using, there are couple things that you do and places&#xA;to modify.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Add new remote your current gitops repository (&lt;code&gt;git remote add [new] [url]&lt;/code&gt;)&lt;/li&gt;&#xA;&lt;li&gt;Push repository into content into new location&lt;/li&gt;&#xA;&lt;li&gt;Edit &lt;code&gt;url&lt;/code&gt; in &lt;code&gt;clusters/homelab/flux-system/gotk-sync.yaml&lt;/code&gt; (&lt;code&gt;url: ssh://HOSTNAME/REPOSITORY.git&lt;/code&gt; as an example)&lt;/li&gt;&#xA;&lt;li&gt;Commit modified &lt;code&gt;gotk-sync.yaml&lt;/code&gt; into repository and push it into new url and old url&lt;/li&gt;&#xA;&lt;li&gt;Issue &lt;code&gt;flux create secret git flux-system --url=ssh://NEW_URL --private-key-file=SSH_KEY --export &amp;gt; SECRET.yaml&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;Depending how you want to handle things, select one of the options:&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;kubectl apply -f SECRET.yaml&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/posts/sops-age&#34; &gt;SOPS encrypt&lt;/a&gt; file into &lt;code&gt;clusters/homelab/flux-system/flux-system.sops.yaml&lt;/code&gt;, &lt;code&gt;git commit &amp;amp;&amp;amp; git push&lt;/code&gt; to new home&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Regardless on what you did on 6th step, don&amp;rsquo;t commit SECRET.yaml into git repository in plain text.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SOPS for Secrets in GitOps</title>
+				<link>http://localhost:1313/posts/sops-age/</link>
+				<pubDate>Tue, 17 Nov 2026 12:00:00 +0200</pubDate>
+				<guid>http://localhost:1313/posts/sops-age/</guid>
+				<description>&lt;p&gt;Secrets are something that you usually need in one form or another when you deploy services into kubernetes cluster.&#xA;One can easily add them with &lt;code&gt;kubectl apply ...&lt;/code&gt; to your kubernetes, but you don&amp;rsquo;t want to commit secrets as plain text&#xA;into git repositories, which is a problem if you want to use GitOps to manage cluster.&lt;/p&gt;&#xA;&lt;p&gt;Kubernetes has number of options that you can use to keep your secrets sealed secrets, external secrets, &amp;hellip;&#xA;but SOPS with age is probably the easiest one to encrypt them in such way that you feel confident to save them&#xA;into git repository.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Introducing My Homelab</title>
 				<link>http://localhost:1313/posts/homelab/</link>
 				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
 				<guid>http://localhost:1313/posts/homelab/</guid>
 				<description>&lt;p&gt;Overview of my homelab.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>SOPS for Secrets in GitOps</title>
-				<link>http://localhost:1313/posts/sops-age/</link>
-				<pubDate>Mon, 09 Nov 2026 12:00:00 +0200</pubDate>
-				<guid>http://localhost:1313/posts/sops-age/</guid>
-				<description>&lt;p&gt;Secrets are something that you can&amp;rsquo;t avoid when you deploy services into your kubernetes cluster.&#xA;You could easily add them with &lt;code&gt;kubectl apply ...&lt;/code&gt; to your kubernetes, but you don&amp;rsquo;t want to commit&#xA;secrets into git repositories, which is a problem if you want to use GitOps.&lt;/p&gt;&#xA;&lt;p&gt;Kubernetes has number of options that you can use to keep your secrets sealed secrets, external secrets, &amp;hellip;&#xA;but SOPS with age is probably the easiest one to encrypt them in your homelab&amp;rsquo;s gitops repository (at least if you use fluxcd).&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Using AWS Control Tower with terraform</title>
